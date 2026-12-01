@@ -26,7 +26,7 @@ scripts/
   1_sample_and_score/            sampling, Maia-3 entropy, Stockfish scoring, depth-convergence test
   2_engine_subsample/            MultiPV-20 re-scoring and the Stockfish-derived entropy comparison
   3_analysis/                    correlations, regressions, robustness checks, supplementary tables
-  4_figures/                     Figures 1, 2 and 3
+  4_figures/                     Figures 2 and 3
 results/                         output files for the tables and figures reported in the paper
 ```
 
@@ -76,8 +76,7 @@ bash scripts/3_analysis/run_all.sh games rows
 python scripts/3_analysis/supplementary_checks.py games rows \
     data/engine_subsample/engine_subsample_moves.csv.gz
 
-# 5. Figures 1, 2 and 3 (Figure 1 needs Maia-3 and torch to compute the example distributions)
-python scripts/4_figures/fig1_positions.py games rows fig1_positions.json && python scripts/4_figures/make_fig1.py fig1_positions.json
+# 5. Figures 2 and 3
 python scripts/3_analysis/fig_data.py games rows moves.pkl && python scripts/4_figures/make_fig2.py
 python scripts/4_figures/make_fig3.py data/engine_subsample/engine_subsample_moves.csv.gz results/eng14.json
 ```

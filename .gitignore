@@ -4,4 +4,3 @@ __pycache__/
 rows/
 games/
 *.log
-fig1_positions.json
